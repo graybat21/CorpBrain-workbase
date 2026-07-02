@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "30db9873b8019bd4",
+    "type": "split",
+    "children": [
+      {
+        "id": "943a4c274dce0f4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "931c2f354595a467",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c8a6028973e64c7",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6eddcdc5ed2ae6e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c260e89c7ab64103",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "8ed71619cfc95ec2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "cc39f9e3defaa497",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9dfffd645bb144f2",
+    "type": "split",
+    "children": [
+      {
+        "id": "438a8ca3ac80a188",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da97a81e954dc0db",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "f0efb03b9dca589e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "0d2db1d5978637cd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "5ae7494063079759",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "0b3ab879603dfdaf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "931c2f354595a467",
+  "lastOpenFiles": [
+    "wiki/concepts/Revenue_Model.md",
+    "wiki/index.md",
+    "06_이동_및_참조수정결과.md",
+    "raw/13_SRS-draft.md",
+    "raw/12_CorpBrain_PRD_v0.5.md",
+    "raw/11_VPS_v5.md",
+    "raw/10_JTBD_심층_인터뷰_결과_보고서.md",
+    "raw/09_최종시장기회판단_AOS_DOS.md",
+    "raw/08_고객여정지도_최종.md",
+    "raw/07_페르소나_스펙트럼_최종.md",
+    "raw/06_통합_시장분석_검증리포트.md",
+    "raw/06_CorpBrain_통합_시장분석_요약본.md",
+    "raw/06-10_CorpBrain_TAM_SAM_SOM_산출표.md",
+    "raw/05_문제정의서-실무자관점.md",
+    "raw/04_KSFs.md",
+    "raw/03_통합 가치사슬설계.md",
+    "raw/02_CorpBrain_시장별_5Forces_비교_및_융합전략.md",
+    "raw/01_CorpBrain_Business_One_Pager.md",
+    "wiki/concepts/Zero_UI.md",
+    "wiki/entities/CorpBrain.md",
+    "01_결과물.md",
+    "wiki/sources/S13_SRS.md",
+    "wiki/sources/S12_PRD.md",
+    "wiki/sources/S11_VPS.md",
+    "wiki/sources/S10_JTBD_심층인터뷰.md",
+    "wiki/sources/S09_AOS_DOS_기회판단.md"
+  ]
+}
